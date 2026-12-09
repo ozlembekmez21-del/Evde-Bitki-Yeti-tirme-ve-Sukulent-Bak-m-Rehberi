@@ -1,2 +1,5 @@
-# Evde-Bitki-Yeti-tirme-ve-Sukulent-Bak-m-Rehberi
-Evde Bitki Yetiştirme ve Sukulent Bakım Rehberi
+# Yeşil Köşe - Evde Bitki Yetiştirme ve Sukulent Bakım Rehberi
+Web Tasarımı dersi projesi (HTML5 + CSS3).
+
+Sayfalar: index.html, hakkimizda.html, rehber.html (nem/sıcaklık tablosu), iletisim.html (soru-cevap formu)
+Canlı yayın: GitHub Pages (Settings > Pages > main / root)
