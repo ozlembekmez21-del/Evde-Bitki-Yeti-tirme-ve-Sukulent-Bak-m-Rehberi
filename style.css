@@ -218,7 +218,7 @@ details p { margin: 10px 0 0; }
 form { display: grid; gap: 18px; max-width: 680px; }
 .alan { display: flex; flex-direction: column; gap: 6px; }
 label, legend { font-weight: 700; color: var(--yesil-koyu); }
-input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select, textarea {
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea {
   width: 100%;
   padding: 12px 14px;
   border: 2px solid #cfe0d4;
